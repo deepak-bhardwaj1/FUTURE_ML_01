@@ -1,0 +1,7 @@
+Sales Forecasting Model Metrics
+========================================
+Model Accuracy: 75.6%
+MAE: $90.88
+RMSE: $107.63
+MAPE: 24.4%
+Total Forecast (30 days): $13,575.02
